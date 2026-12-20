@@ -1,0 +1,26 @@
+{
+  "rows": 407,
+  "family_labels": [
+    "AC",
+    "AT",
+    "AU",
+    "CA",
+    "CM",
+    "IA",
+    "IR",
+    "MA",
+    "MP",
+    "PE",
+    "PS",
+    "RA",
+    "SC",
+    "SI"
+  ],
+  "ambiguous_examine_phrases_excluded": 20,
+  "source_csv_sha256": {
+    "implementation_examples": "d6a73cfe5a125d084d80ff22065e32181a2f9f679b12c3d27a5bc784f692cc61",
+    "assessment_objects": "746d9366deb92bc7970e42b01d637225a981aeb4d1f5de7ac3b27dc074a6aabe"
+  },
+  "candidate_sha256": "0a0e90968dd1d5487c85e8cdbe1cb410e09f99bf2ff3790cfb01b7fc44a83490",
+  "warning": "Government-authored guidance examples and assessment objects; not contractor assessment evidence."
+}

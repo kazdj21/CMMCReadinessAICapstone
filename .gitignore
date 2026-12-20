@@ -1,0 +1,62 @@
+# Intermediate AI-generated label drafts and comparison artifacts (keep locally)
+model_tests/benchmark_cases.csv
+model_tests/compare_reviews.py
+model_tests/reviewer_comparison.csv
+model_tests/reviewer_evaluations.csv
+
+# Student-facing educational materials (keep locally; exclude from submission repo)
+docs/study_guide/
+docs/implementation_journal/
+docs/private/
+docs/oral_defense/
+student_materials/
+docs/CAPSTONE_WRITEUP_DRAFT.md
+docs/decisions/ADR-009-PHASE8-AUDIT-AND-STUDY-GUIDE.md
+docs/decisions/ADR-010-REMOVE-SYNTHETIC-EVALUATION-PACKAGE.md
+
+# Local planning materials and source-document archive
+planning/
+prompts/
+scratch/
+CMMC_Readiness_AI_Capstone_Project_Plan.pdf
+cmmc_dataset.zip
+cmmc_feasibility.zip
+/materials/
+main.ipynb
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Local application state
+data/workspace/organization.json
+outputs/reports/
+outputs/logs/
+
+# Temporary and operating system files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Generated local execution trace viewer
+outputs/debugger/
+outputs/evaluation/
+outputs/trace.html
+
+# Locally generated dashboard charts
+outputs/dashboard_*.png

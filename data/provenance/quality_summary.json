@@ -1,0 +1,27 @@
+{
+  "requirements": 110,
+  "objectives": 320,
+  "examples": 120,
+  "assessment_object_rows": 1558,
+  "assessment_objects_by_method": {
+    "Examine": 979,
+    "Interview": 362,
+    "Test": 217
+  },
+  "considerations": 233,
+  "examples_with_explicit_objective_ids": 119,
+  "considerations_with_explicit_objective_ids": 232,
+  "example_exact_normalized_duplicates": 0,
+  "median_example_words": 75.0,
+  "examine_unique_normalized_objects": 307,
+  "examine_objects_repeated_across_requirements": 110,
+  "examine_objects_repeated_across_domains": 20,
+  "examine_objects_single_domain": 287,
+  "review_flags": [],
+  "nist_crosscheck": {
+    "chapter_3_ids": 110,
+    "normalized_matches": 110,
+    "normalization": "case, non-word characters, and trailing numerical footnote markers after final period ignored",
+    "not_matched": []
+  }
+}

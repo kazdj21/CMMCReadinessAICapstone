@@ -1,0 +1,40 @@
+{
+  "model_type": "TF-IDF + class-weighted LogisticRegression",
+  "model_version": "1.0.0",
+  "random_seed": 42,
+  "training_records": 407,
+  "family_labels": [
+    "AC",
+    "AT",
+    "AU",
+    "CA",
+    "CM",
+    "IA",
+    "IR",
+    "MA",
+    "MP",
+    "PE",
+    "PS",
+    "RA",
+    "SC",
+    "SI"
+  ],
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true
+  },
+  "logistic_regression": {
+    "max_iter": 1000,
+    "class_weight": "balanced"
+  },
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.10.0",
+  "training_sha256": "0a0e90968dd1d5487c85e8cdbe1cb410e09f99bf2ff3790cfb01b7fc44a83490",
+  "trained_at_utc": "2026-12-17T04:10:46.749710+00:00",
+  "evaluation_status": "training-only command; separate reviewer-case benchmark is under model_tests"
+}

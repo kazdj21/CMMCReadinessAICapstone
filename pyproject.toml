@@ -1,0 +1,29 @@
+[tool.poe.tasks]
+# Run the local Streamlit application.
+start = "streamlit run app.py"
+
+# Run the deterministic test suite without contacting an LLM provider.
+test = "python -m unittest discover -s tests -v"
+
+# Focused interface and edge-case checks for the local recommenders.
+test-models = "python -m pytest -q model_tests"
+
+# Print exploratory ranking metrics for the curated narrative benchmark.
+benchmark-models = "python -m model_tests.benchmark"
+
+# Compare AI reviewer labels with each other and the current reference labels.
+
+# Live OpenRouter evaluation with isolated fictional workspaces.
+evaluate-agent-live = "python -m model_tests.live_agent_evaluation"
+
+# Prepare the ML training table or train the local recommender (no evaluation).
+prepare-data = "python -m ml.prepare_training_data"
+train = "python -m ml.train"
+
+# Build and open the end-to-end visual trace in a temporary workspace.
+trace = "python -m debugger.trace_runner --open"
+
+[tool.pytest.ini_options]
+testpaths = ["model_tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

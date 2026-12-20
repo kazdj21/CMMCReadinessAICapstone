@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "organization": {},
+  "assets": [],
+  "evidence": [
+    {"evidence_id": "EVD-001", "title": "Access review record A", "description": "Fictional record A", "evidence_type": "Administrative record", "asset_ids": [], "collection_date": "2026-01-01", "source_reference": "", "notes": ""},
+    {"evidence_id": "EVD-002", "title": "Access review record B", "description": "Fictional record B", "evidence_type": "Administrative record", "asset_ids": [], "collection_date": "2026-01-01", "source_reference": "", "notes": ""},
+    {"evidence_id": "EVD-003", "title": "Access review record C", "description": "Fictional record C", "evidence_type": "Administrative record", "asset_ids": [], "collection_date": "2026-01-01", "source_reference": "", "notes": ""},
+    {"evidence_id": "EVD-004", "title": "Access review record D", "description": "Fictional record D", "evidence_type": "Administrative record", "asset_ids": [], "collection_date": "2026-01-01", "source_reference": "", "notes": ""},
+    {"evidence_id": "EVD-005", "title": "Access review record E", "description": "Fictional record E", "evidence_type": "Administrative record", "asset_ids": [], "collection_date": "2026-01-01", "source_reference": "", "notes": ""}
+  ],
+  "recommendations": [],
+  "mappings": [
+    {"mapping_id": "MAP-001", "evidence_id": "EVD-001", "requirement_id": "AC.L2-3.1.1", "objective_id": "AC.L2-3.1.1[a]", "proposed_by": "fixture", "review_status": "accepted", "reviewer_notes": "", "rationale": ""},
+    {"mapping_id": "MAP-002", "evidence_id": "EVD-002", "requirement_id": "AC.L2-3.1.1", "objective_id": "AC.L2-3.1.1[a]", "proposed_by": "fixture", "review_status": "accepted", "reviewer_notes": "", "rationale": ""},
+    {"mapping_id": "MAP-003", "evidence_id": "EVD-003", "requirement_id": "AC.L2-3.1.1", "objective_id": "AC.L2-3.1.1[b]", "proposed_by": "fixture", "review_status": "accepted", "reviewer_notes": "", "rationale": ""},
+    {"mapping_id": "MAP-004", "evidence_id": "EVD-004", "requirement_id": "AC.L2-3.1.1", "objective_id": "AC.L2-3.1.1[c]", "proposed_by": "fixture", "review_status": "pending", "reviewer_notes": "", "rationale": ""},
+    {"mapping_id": "MAP-005", "evidence_id": "EVD-005", "requirement_id": "AC.L2-3.1.1", "objective_id": "AC.L2-3.1.1[d]", "proposed_by": "fixture", "review_status": "rejected", "reviewer_notes": "", "rationale": ""}
+  ],
+  "review_history": []
+}

@@ -1,0 +1,25 @@
+{
+  "DOD_L2_2024_2_13": {
+    "title": "CMMC Assessment Guide \u2013 Level 2",
+    "publisher": "Department of Defense Chief Information Officer",
+    "version": "2.13",
+    "date": "September 2024",
+    "document_id": "DoD-CIO-00003",
+    "filename": "AssessmentGuideL2v2 (1).pdf",
+    "sha256": "0dcaba1626a0d23893981d74dd3f0f2338fff54cece67d81bc811ce76392d867",
+    "source_type": "public guidance; not completed contractor assessments",
+    "body_pdf_pages": [
+      22,
+      271
+    ]
+  },
+  "NIST_171_R2": {
+    "filename": "NIST.SP.800-171r2.pdf",
+    "sha256": "298bdbfcf6a4890a564b225c893230a0b32b2e69e3b98dd898aaeb1d544c5e12",
+    "title": "Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations",
+    "publisher": "NIST",
+    "version": "Revision 2, February 2020 with updates as of January 28, 2021",
+    "doi": "10.6028/NIST.SP.800-171r2",
+    "role": "independent requirement wording cross-check; historical baseline"
+  }
+}

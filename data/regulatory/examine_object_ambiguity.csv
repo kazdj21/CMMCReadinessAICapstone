@@ -1,0 +1,308 @@
+normalized_text,occurrences,distinct_requirements,distinct_domains,domains,requirement_ids
+other relevant documents or records,109,109,14,AC|AT|AU|CA|CM|IA|IR|MA|MP|PE|PS|RA|SC|SI,AC.L2-3.1.1|AC.L2-3.1.10|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.20|AC.L2-3.1.21|AC.L2-3.1.22|AC.L2-3.1.3|AC.L2-3.1.4|AC.L2-3.1.5|AC.L2-3.1.6|AC.L2-3.1.7|AC.L2-3.1.8|AC.L2-3.1.9|AT.L2-3.2.1|AT.L2-3.2.2|AT.L2-3.2.3|AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.3|AU.L2-3.3.4|AU.L2-3.3.5|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.8|AU.L2-3.3.9|CA.L2-3.12.1|CA.L2-3.12.2|CA.L2-3.12.3|CA.L2-3.12.4|CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9|IA.L2-3.5.1|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|IA.L2-3.5.6|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9|IR.L2-3.6.1|IR.L2-3.6.2|IR.L2-3.6.3|MA.L2-3.7.1|MA.L2-3.7.2|MA.L2-3.7.3|MA.L2-3.7.4|MA.L2-3.7.5|MA.L2-3.7.6|MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.3|MP.L2-3.8.4|MP.L2-3.8.5|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8|MP.L2-3.8.9|PE.L2-3.10.1|PE.L2-3.10.2|PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5|PE.L2-3.10.6|PS.L2-3.9.1|PS.L2-3.9.2|RA.L2-3.11.1|RA.L2-3.11.2|RA.L2-3.11.3|SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.12|SC.L2-3.13.13|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.16|SC.L2-3.13.2|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9|SI.L2-3.14.1|SI.L2-3.14.2|SI.L2-3.14.3|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6|SI.L2-3.14.7
+system security plan,107,107,14,AC|AT|AU|CA|CM|IA|IR|MA|MP|PE|PS|RA|SC|SI,AC.L2-3.1.1|AC.L2-3.1.10|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.20|AC.L2-3.1.21|AC.L2-3.1.22|AC.L2-3.1.3|AC.L2-3.1.4|AC.L2-3.1.5|AC.L2-3.1.6|AC.L2-3.1.7|AC.L2-3.1.8|AC.L2-3.1.9|AT.L2-3.2.1|AT.L2-3.2.2|AT.L2-3.2.3|AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.3|AU.L2-3.3.4|AU.L2-3.3.5|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.8|AU.L2-3.3.9|CA.L2-3.12.1|CA.L2-3.12.2|CA.L2-3.12.3|CA.L2-3.12.4|CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|IA.L2-3.5.6|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9|IR.L2-3.6.1|IR.L2-3.6.2|IR.L2-3.6.3|MA.L2-3.7.1|MA.L2-3.7.2|MA.L2-3.7.3|MA.L2-3.7.4|MA.L2-3.7.5|MA.L2-3.7.6|MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.3|MP.L2-3.8.4|MP.L2-3.8.5|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8|PE.L2-3.10.1|PE.L2-3.10.2|PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5|PE.L2-3.10.6|PS.L2-3.9.1|RA.L2-3.11.1|RA.L2-3.11.2|RA.L2-3.11.3|SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.11|SC.L2-3.13.12|SC.L2-3.13.13|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.16|SC.L2-3.13.2|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9|SI.L2-3.14.1|SI.L2-3.14.2|SI.L2-3.14.3|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6|SI.L2-3.14.7
+system configuration settings and associated documentation,72,72,8,AC|AU|CM|IA|MA|MP|SC|SI,AC.L2-3.1.1|AC.L2-3.1.10|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.20|AC.L2-3.1.21|AC.L2-3.1.3|AC.L2-3.1.4|AC.L2-3.1.5|AC.L2-3.1.6|AC.L2-3.1.7|AC.L2-3.1.8|AC.L2-3.1.9|AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.4|AU.L2-3.3.5|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.9|CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9|IA.L2-3.5.1|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|IA.L2-3.5.6|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9|MA.L2-3.7.5|MP.L2-3.8.3|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8|MP.L2-3.8.9|SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.11|SC.L2-3.13.12|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.16|SC.L2-3.13.2|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9|SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6|SI.L2-3.14.7
+system design documentation,66,66,8,AC|AU|CM|IA|MA|MP|SC|SI,AC.L2-3.1.1|AC.L2-3.1.10|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.3|AC.L2-3.1.5|AC.L2-3.1.7|AC.L2-3.1.8|AC.L2-3.1.9|AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.4|AU.L2-3.3.5|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.8|AU.L2-3.3.9|CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|IA.L2-3.5.6|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9|MA.L2-3.7.5|MP.L2-3.8.3|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8|SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.11|SC.L2-3.13.12|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.16|SC.L2-3.13.2|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9|SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6|SI.L2-3.14.7
+system audit logs and records,62,61,7,AC|AU|CM|IA|MP|SC|SI,AC.L2-3.1.1|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.22|AC.L2-3.1.3|AC.L2-3.1.4|AC.L2-3.1.6|AC.L2-3.1.7|AC.L2-3.1.8|AC.L2-3.1.9|AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.3|AU.L2-3.3.4|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.9|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9|IA.L2-3.5.1|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|MP.L2-3.8.3|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8|SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.11|SC.L2-3.13.12|SC.L2-3.13.13|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9|SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6
+access control policy and procedures,6,6,3,AU|MP|SC,AU.L2-3.3.8|AU.L2-3.3.9|MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.5|SC.L2-3.13.12
+enterprise architecture documentation,4,4,3,CA|CM|SC,CA.L2-3.12.3|CA.L2-3.12.4|CM.L2-3.4.1|SC.L2-3.13.2
+system monitoring records,4,4,3,AC|CM|SC,AC.L2-3.1.1|CM.L2-3.4.9|SC.L2-3.13.13|SC.L2-3.13.14
+configuration management plan,12,12,2,AC|CM,AC.L2-3.1.12|AC.L2-3.1.16|AC.L2-3.1.18|CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9
+list of system accounts,4,4,2,IA|PS,IA.L2-3.5.1|IA.L2-3.5.3|IA.L2-3.5.6|PS.L2-3.9.2
+continuous monitoring strategy,3,3,2,CM|SI,CM.L2-3.4.9|SI.L2-3.14.6|SI.L2-3.14.7
+media sanitization records,3,3,2,MA|MP,MA.L2-3.7.1|MA.L2-3.7.3|MP.L2-3.8.3
+procedures addressing account management,3,3,2,AC|IA,AC.L2-3.1.1|AC.L2-3.1.5|IA.L2-3.5.6
+procedures addressing system security plan reviews and updates,3,3,2,CA|SC,CA.L2-3.12.3|CA.L2-3.12.4|SC.L2-3.13.2
+records of system security plan reviews and updates,3,3,2,CA|SC,CA.L2-3.12.3|CA.L2-3.12.4|SC.L2-3.13.2
+security assessment report,3,3,2,CA|RA,CA.L2-3.12.2|RA.L2-3.11.2|RA.L2-3.11.3
+security planning policy,3,3,2,CA|SC,CA.L2-3.12.3|CA.L2-3.12.4|SC.L2-3.13.2
+access control records,2,2,2,MA|MP,MA.L2-3.7.6|MP.L2-3.8.1
+cryptographic mechanisms and associated configuration documentation,2,2,2,AC|SC,AC.L2-3.1.13|SC.L2-3.13.16
+procedures addressing system security plan development and implementation,2,2,2,CA|SC,CA.L2-3.12.4|SC.L2-3.13.2
+access control policy,20,20,1,AC,AC.L2-3.1.1|AC.L2-3.1.10|AC.L2-3.1.11|AC.L2-3.1.12|AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15|AC.L2-3.1.16|AC.L2-3.1.17|AC.L2-3.1.18|AC.L2-3.1.19|AC.L2-3.1.2|AC.L2-3.1.20|AC.L2-3.1.21|AC.L2-3.1.22|AC.L2-3.1.3|AC.L2-3.1.4|AC.L2-3.1.5|AC.L2-3.1.6|AC.L2-3.1.8
+system and communications protection policy,16,16,1,SC,SC.L2-3.13.1|SC.L2-3.13.10|SC.L2-3.13.11|SC.L2-3.13.12|SC.L2-3.13.13|SC.L2-3.13.14|SC.L2-3.13.15|SC.L2-3.13.16|SC.L2-3.13.2|SC.L2-3.13.3|SC.L2-3.13.4|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7|SC.L2-3.13.8|SC.L2-3.13.9
+identification and authentication policy,11,11,1,IA,IA.L2-3.5.1|IA.L2-3.5.10|IA.L2-3.5.11|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5|IA.L2-3.5.6|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9
+audit and accountability policy,9,9,1,AU,AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.3|AU.L2-3.3.4|AU.L2-3.3.5|AU.L2-3.3.6|AU.L2-3.3.7|AU.L2-3.3.8|AU.L2-3.3.9
+configuration management policy,9,9,1,CM,CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8|CM.L2-3.4.9
+system and information integrity policy,8,7,1,SI,SI.L2-3.14.1|SI.L2-3.14.2|SI.L2-3.14.3|SI.L2-3.14.4|SI.L2-3.14.5|SI.L2-3.14.6|SI.L2-3.14.7
+system media protection policy,8,8,1,MP,MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.3|MP.L2-3.8.4|MP.L2-3.8.5|MP.L2-3.8.6|MP.L2-3.8.7|MP.L2-3.8.8
+change control records,7,7,1,CM,CM.L2-3.4.1|CM.L2-3.4.2|CM.L2-3.4.3|CM.L2-3.4.4|CM.L2-3.4.5|CM.L2-3.4.7|CM.L2-3.4.8
+maintenance records,6,6,1,MA,MA.L2-3.7.1|MA.L2-3.7.2|MA.L2-3.7.3|MA.L2-3.7.4|MA.L2-3.7.5|MA.L2-3.7.6
+physical and environmental protection policy,6,6,1,PE,PE.L2-3.10.1|PE.L2-3.10.2|PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5|PE.L2-3.10.6
+procedures addressing authenticator management,6,6,1,IA,IA.L2-3.5.10|IA.L2-3.5.2|IA.L2-3.5.5|IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9
+procedures addressing user identification and authentication,6,6,1,IA,IA.L2-3.5.1|IA.L2-3.5.10|IA.L2-3.5.2|IA.L2-3.5.3|IA.L2-3.5.4|IA.L2-3.5.5
+system maintenance policy,6,6,1,MA,MA.L2-3.7.1|MA.L2-3.7.2|MA.L2-3.7.3|MA.L2-3.7.4|MA.L2-3.7.5|MA.L2-3.7.6
+physical and environmental protection policy and procedures,4,4,1,MP,MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.4|MP.L2-3.8.5
+procedures addressing boundary protection,4,4,1,SC,SC.L2-3.13.1|SC.L2-3.13.5|SC.L2-3.13.6|SC.L2-3.13.7
+security configuration checklists,4,4,1,CM,CM.L2-3.4.2|CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8
+system incident reports,4,4,1,AU,AU.L2-3.3.1|AU.L2-3.3.2|AU.L2-3.3.3|AU.L2-3.3.4
+change control records associated with managing system authenticators,3,3,1,IA,IA.L2-3.5.10|IA.L2-3.5.2|IA.L2-3.5.5
+configuration management policy and procedures,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+designated controlled areas,3,3,1,MP,MP.L2-3.8.2|MP.L2-3.8.4|MP.L2-3.8.5
+incident response plan,3,3,1,IR,IR.L2-3.6.1|IR.L2-3.6.2|IR.L2-3.6.3
+incident response policy,3,3,1,IR,IR.L2-3.6.1|IR.L2-3.6.2|IR.L2-3.6.3
+inventory records of physical access control devices,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+list of security safeguards controlling access to designated publicly accessible areas within facility,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+list of system authenticator types,3,3,1,IA,IA.L2-3.5.10|IA.L2-3.5.2|IA.L2-3.5.5
+malicious code protection mechanisms,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+password configurations and associated documentation,3,3,1,IA,IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9
+password policy,3,3,1,IA,IA.L2-3.5.7|IA.L2-3.5.8|IA.L2-3.5.9
+physical access control devices,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+physical access control logs or records,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+procedures addressing least functionality in the system,3,3,1,CM,CM.L2-3.4.6|CM.L2-3.4.7|CM.L2-3.4.8
+procedures addressing malicious code protection,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+procedures addressing media storage,3,3,1,MP,MP.L2-3.8.1|MP.L2-3.8.2|MP.L2-3.8.5
+procedures addressing physical access control,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+procedures addressing remote access to the system,3,3,1,AC,AC.L2-3.1.13|AC.L2-3.1.14|AC.L2-3.1.15
+procedures addressing system monitoring tools and techniques,3,2,1,SI,SI.L2-3.14.6|SI.L2-3.14.7
+record of actions initiated by malicious code protection mechanisms in response to malicious code detection,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+records of key and lock combination changes,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+records of malicious code protection updates,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+risk assessment,3,3,1,RA,RA.L2-3.11.1|RA.L2-3.11.2|RA.L2-3.11.3
+risk assessment policy,3,3,1,RA,RA.L2-3.11.1|RA.L2-3.11.2|RA.L2-3.11.3
+scan results from malicious code protection mechanisms,3,3,1,SI,SI.L2-3.14.2|SI.L2-3.14.4|SI.L2-3.14.5
+security awareness and training policy,3,3,1,AT,AT.L2-3.2.1|AT.L2-3.2.2|AT.L2-3.2.3
+storage locations for physical access control devices,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+system architecture and configuration documentation,3,3,1,CM,CM.L2-3.4.1|CM.L2-3.4.3|CM.L2-3.4.5
+system entry and exit points,3,3,1,PE,PE.L2-3.10.3|PE.L2-3.10.4|PE.L2-3.10.5
+access authorization records,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+account management compliance reviews,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+account management documents,2,2,1,AC,AC.L2-3.1.20|AC.L2-3.1.21
+boundary protection hardware and software,2,2,1,SC,SC.L2-3.13.1|SC.L2-3.13.5
+contingency plan,2,2,1,IR,IR.L2-3.6.1|IR.L2-3.6.3
+contingency planning policy,2,2,1,IR,IR.L2-3.6.1|IR.L2-3.6.3
+documented approval of system use notification messages or banners,2,2,1,AC,AC.L2-3.1.7|AC.L2-3.1.9
+enterprise security architecture documentation,2,2,1,SC,SC.L2-3.13.1|SC.L2-3.13.5
+equipment sanitization records,2,2,1,MA,MA.L2-3.7.1|MA.L2-3.7.3
+list of active system accounts and the name of the individual associated with each account,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+list of conditions for group and role membership,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+list of key internal boundaries of the system,2,2,1,SC,SC.L2-3.13.1|SC.L2-3.13.5
+list of recently disabled system accounts along with the name of the individual associated with each account,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+locations within system where monitoring devices are deployed,2,2,1,SI,SI.L2-3.14.6|SI.L2-3.14.7
+manufacturer or vendor maintenance specifications,2,2,1,MA,MA.L2-3.7.1|MA.L2-3.7.3
+notifications or records of recently transferred separated or terminated employees,2,2,1,AC,AC.L2-3.1.1|AC.L2-3.1.5
+patch and vulnerability management records,2,2,1,RA,RA.L2-3.11.2|RA.L2-3.11.3
+personnel security policy,2,2,1,PS,PS.L2-3.9.1|PS.L2-3.9.2
+privacy and security policies procedures addressing system use notification,2,2,1,AC,AC.L2-3.1.7|AC.L2-3.1.9
+procedures addressing application partitioning,2,2,1,SC,SC.L2-3.13.3|SC.L2-3.13.4
+procedures addressing audit record generation,2,2,1,AU,AU.L2-3.3.1|AU.L2-3.3.2
+procedures addressing audit records and event types,2,2,1,AU,AU.L2-3.3.2|AU.L2-3.3.3
+procedures addressing controlled system maintenance,2,2,1,MA,MA.L2-3.7.1|MA.L2-3.7.3
+procedures addressing least privilege,2,2,1,AC,AC.L2-3.1.5|AC.L2-3.1.6
+procedures addressing media usage restrictions,2,2,1,MP,MP.L2-3.8.7|MP.L2-3.8.8
+procedures addressing protection of audit information,2,2,1,AU,AU.L2-3.3.8|AU.L2-3.3.9
+procedures addressing security awareness training implementation,2,2,1,AT,AT.L2-3.2.1|AT.L2-3.2.3
+procedures addressing the use of external systems,2,2,1,AC,AC.L2-3.1.20|AC.L2-3.1.21
+procedures addressing vulnerability scanning,2,2,1,RA,RA.L2-3.11.2|RA.L2-3.11.3
+rules of behavior,2,2,1,MP,MP.L2-3.8.7|MP.L2-3.8.8
+security assessment and authorization policy,2,2,1,CA,CA.L2-3.12.1|CA.L2-3.12.2
+security assessment plan,2,2,1,CA,CA.L2-3.12.1|CA.L2-3.12.2
+security awareness training curriculum,2,2,1,AT,AT.L2-3.2.1|AT.L2-3.2.3
+security awareness training materials,2,2,1,AT,AT.L2-3.2.1|AT.L2-3.2.3
+system connection or processing agreements,2,2,1,AC,AC.L2-3.1.20|AC.L2-3.1.21
+system maintenance tools and associated documentation,2,2,1,MA,MA.L2-3.7.2|MA.L2-3.7.4
+system media,2,2,1,MP,MP.L2-3.8.2|MP.L2-3.8.5
+system monitoring tools and techniques documentation,2,2,1,SI,SI.L2-3.14.6|SI.L2-3.14.7
+system use notification messages,2,2,1,AC,AC.L2-3.1.7|AC.L2-3.1.9
+system use policy,2,2,1,MP,MP.L2-3.8.7|MP.L2-3.8.8
+training records,2,2,1,AT,AT.L2-3.2.1|AT.L2-3.2.2
+user acknowledgements of notification message or banner,2,2,1,AC,AC.L2-3.1.7|AC.L2-3.1.9
+vulnerability scanning results,2,2,1,RA,RA.L2-3.11.2|RA.L2-3.11.3
+vulnerability scanning tools and associated configuration documentation,2,2,1,RA,RA.L2-3.11.2|RA.L2-3.11.3
+access authorizations,1,1,1,AU,AU.L2-3.3.9
+access control list,1,1,1,AU,AU.L2-3.3.9
+access credentials,1,1,1,CM,CM.L2-3.4.5
+agenda minutes from configuration change control oversight meetings,1,1,1,CM,CM.L2-3.4.3
+analysis tools and associated outputs,1,1,1,CM,CM.L2-3.4.4
+any other relevant documents or records,1,1,1,SC,SC.L2-3.13.11
+applicable standards and policies addressing media sanitization,1,1,1,MP,MP.L2-3.8.3
+assessments of safeguards at alternate work sites,1,1,1,PE,PE.L2-3.10.6
+audit logging tools,1,1,1,AU,AU.L2-3.3.8
+audit record reduction review analysis and reporting tools,1,1,1,AU,AU.L2-3.3.6
+authorization credentials,1,1,1,PE,PE.L2-3.10.1
+authorization records,1,1,1,SC,SC.L2-3.13.13
+authorizations for mobile device connections to organizational systems,1,1,1,AC,AC.L2-3.1.18
+authorized personnel access list,1,1,1,PE,PE.L2-3.10.1
+backup storage locations,1,1,1,MP,MP.L2-3.8.9
+baseline configuration,1,1,1,CM,CM.L2-3.4.2
+change control audit and review reports,1,1,1,CM,CM.L2-3.4.3
+codes of federal regulations,1,1,1,AT,AT.L2-3.2.2
+cryptographic mechanisms,1,1,1,SC,SC.L2-3.13.10
+cryptographic module validation certificates,1,1,1,SC,SC.L2-3.13.11
+diagnostic records,1,1,1,MA,MA.L2-3.7.5
+documented reviews of programs functions ports protocols and or services,1,1,1,CM,CM.L2-3.4.7
+encryption mechanisms and associated configuration documentation,1,1,1,AC,AC.L2-3.1.19
+evidence supporting approved deviations from established configuration settings,1,1,1,CM,CM.L2-3.4.2
+facility diagram layout,1,1,1,SI,SI.L2-3.14.7
+facility diagram or layout,1,1,1,SI,SI.L2-3.14.6
+incident reporting records and documentation,1,1,1,IR,IR.L2-3.6.2
+incident response records and documentation,1,1,1,IR,IR.L2-3.6.2
+incident response test plan,1,1,1,IR,IR.L2-3.6.3
+incident response test results,1,1,1,IR,IR.L2-3.6.3
+incident response testing material,1,1,1,IR,IR.L2-3.6.3
+incident response training curriculum,1,1,1,IR,IR.L2-3.6.1
+incident response training materials,1,1,1,IR,IR.L2-3.6.1
+incident response training records,1,1,1,IR,IR.L2-3.6.1
+information flow control policies,1,1,1,AC,AC.L2-3.1.3
+insider threat policy and procedures,1,1,1,AT,AT.L2-3.2.3
+installation change control records for security relevant software and firmware updates,1,1,1,SI,SI.L2-3.14.1
+inventory review and update records,1,1,1,CM,CM.L2-3.4.1
+list of acceptable mobile code and mobile code technologies,1,1,1,SC,SC.L2-3.13.13
+list of all managed network access control points,1,1,1,AC,AC.L2-3.1.14
+list of applications accessible from external systems,1,1,1,AC,AC.L2-3.1.20
+list of approved authorizations including remote access authorizations,1,1,1,AC,AC.L2-3.1.2
+list of authorized personnel,1,1,1,MA,MA.L2-3.7.6
+list of conditions or trigger events requiring session disconnect,1,1,1,AC,AC.L2-3.1.11
+list of devices and systems authorized to connect to organizational systems,1,1,1,AC,AC.L2-3.1.1
+list of divisions of responsibility and separation of duties,1,1,1,AC,AC.L2-3.1.4
+list of fips validated cryptographic modules,1,1,1,SC,SC.L2-3.13.11
+list of flaws and vulnerabilities potentially affecting the system,1,1,1,SI,SI.L2-3.14.1
+list of identifiers generated from physical access control devices,1,1,1,IA,IA.L2-3.5.6
+list of information at rest requiring confidentiality protections,1,1,1,SC,SC.L2-3.13.16
+list of information flow authorizations,1,1,1,AC,AC.L2-3.1.3
+list of organization defined event types to be logged,1,1,1,AU,AU.L2-3.3.3
+list of personnel to be notified in case of an audit logging processing failure,1,1,1,AU,AU.L2-3.3.4
+list of privileged system accounts,1,1,1,IA,IA.L2-3.5.4
+list of recent security flaw remediation actions performed on the system e g list of installed patches service packs hot fixes and other software updates to correct system flaws,1,1,1,SI,SI.L2-3.14.1
+list of rules governing user installed software,1,1,1,CM,CM.L2-3.4.9
+list of safeguards required for alternate work sites,1,1,1,PE,PE.L2-3.10.6
+list of security functions deployed in hardware software and firmware and security relevant information for which access is to be explicitly authorized,1,1,1,AC,AC.L2-3.1.5
+list of software programs authorized to execute on the system,1,1,1,CM,CM.L2-3.4.8
+list of software programs not authorized to execute on the system,1,1,1,CM,CM.L2-3.4.8
+list of system administration personnel,1,1,1,AC,AC.L2-3.1.5
+list of system generated privileged accounts,1,1,1,AC,AC.L2-3.1.5
+list of system generated security functions assigned to system accounts or roles,1,1,1,AC,AC.L2-3.1.6
+list of system media marking security attributes,1,1,1,MP,MP.L2-3.8.4
+list of unacceptable mobile code and mobile technologies,1,1,1,SC,SC.L2-3.13.13
+list of users authorized to post publicly accessible content on organizational systems,1,1,1,AC,AC.L2-3.1.22
+logical access approvals,1,1,1,CM,CM.L2-3.4.5
+maintenance tool inspection records,1,1,1,MA,MA.L2-3.7.2
+media storage facilities,1,1,1,MP,MP.L2-3.8.1
+mobile code usage restrictions mobile code implementation policy and procedures,1,1,1,SC,SC.L2-3.13.13
+organizational procedures addressing system security plan development and implementation,1,1,1,CA,CA.L2-3.12.3
+physical access approvals,1,1,1,CM,CM.L2-3.4.5
+physical access list reviews,1,1,1,PE,PE.L2-3.10.1
+physical access log reviews,1,1,1,PE,PE.L2-3.10.2
+physical access logs or records,1,1,1,PE,PE.L2-3.10.2
+physical access monitoring records,1,1,1,PE,PE.L2-3.10.2
+physical access termination records and associated documentation,1,1,1,PE,PE.L2-3.10.1
+plan of action,1,1,1,CA,CA.L2-3.12.2
+procedures addressing access control for mobile device usage including restrictions,1,1,1,AC,AC.L2-3.1.18
+procedures addressing access control for mobile devices,1,1,1,AC,AC.L2-3.1.19
+procedures addressing access enforcement,1,1,1,AC,AC.L2-3.1.2
+procedures addressing access restrictions for changes to the system,1,1,1,CM,CM.L2-3.4.5
+procedures addressing alternate work sites for personnel,1,1,1,PE,PE.L2-3.10.6
+procedures addressing audit record reduction and report generation,1,1,1,AU,AU.L2-3.3.6
+procedures addressing audit record review analysis and reporting,1,1,1,AU,AU.L2-3.3.5
+procedures addressing audit review analysis and reporting,1,1,1,AU,AU.L2-3.3.2
+procedures addressing auditable events,1,1,1,AU,AU.L2-3.3.1
+procedures addressing authenticator feedback,1,1,1,IA,IA.L2-3.5.11
+procedures addressing collaborative computing,1,1,1,SC,SC.L2-3.13.12
+procedures addressing configuration management,1,1,1,SI,SI.L2-3.14.1
+procedures addressing configuration settings for the system,1,1,1,CM,CM.L2-3.4.2
+procedures addressing contingency plan testing,1,1,1,IR,IR.L2-3.6.3
+procedures addressing control of audit records,1,1,1,AU,AU.L2-3.3.1
+procedures addressing cryptographic key establishment and management,1,1,1,SC,SC.L2-3.13.10
+procedures addressing cryptographic protection,1,1,1,SC,SC.L2-3.13.11
+procedures addressing divisions of responsibility and separation of duties,1,1,1,AC,AC.L2-3.1.4
+procedures addressing flaw remediation,1,1,1,SI,SI.L2-3.14.1
+procedures addressing identification and authentication,1,1,1,AC,AC.L2-3.1.10
+procedures addressing identifier management,1,1,1,IA,IA.L2-3.5.6
+procedures addressing incident handling,1,1,1,IR,IR.L2-3.6.1
+procedures addressing incident monitoring,1,1,1,IR,IR.L2-3.6.2
+procedures addressing incident reporting,1,1,1,IR,IR.L2-3.6.2
+procedures addressing incident response assistance,1,1,1,IR,IR.L2-3.6.1
+procedures addressing incident response testing,1,1,1,IR,IR.L2-3.6.3
+procedures addressing incident response training,1,1,1,IR,IR.L2-3.6.1
+procedures addressing information flow enforcement,1,1,1,AC,AC.L2-3.1.3
+procedures addressing investigation of and response to suspicious activities,1,1,1,AU,AU.L2-3.3.5
+procedures addressing maintenance personnel,1,1,1,MA,MA.L2-3.7.6
+procedures addressing media access restrictions,1,1,1,MP,MP.L2-3.8.1
+procedures addressing media marking,1,1,1,MP,MP.L2-3.8.4
+procedures addressing media sanitization and disposal,1,1,1,MP,MP.L2-3.8.3
+procedures addressing media transport,1,1,1,MP,MP.L2-3.8.6
+procedures addressing mobile code,1,1,1,SC,SC.L2-3.13.13
+procedures addressing network disconnect,1,1,1,SC,SC.L2-3.13.9
+procedures addressing nonlocal system maintenance,1,1,1,MA,MA.L2-3.7.5
+procedures addressing organizational risk assessments,1,1,1,RA,RA.L2-3.11.1
+procedures addressing personnel screening,1,1,1,PS,PS.L2-3.9.1
+procedures addressing personnel transfer and termination,1,1,1,PS,PS.L2-3.9.2
+procedures addressing physical access authorizations,1,1,1,PE,PE.L2-3.10.1
+procedures addressing physical access monitoring,1,1,1,PE,PE.L2-3.10.2
+procedures addressing plan of action,1,1,1,CA,CA.L2-3.12.2
+procedures addressing protection of information at rest,1,1,1,SC,SC.L2-3.13.16
+procedures addressing publicly accessible content,1,1,1,AC,AC.L2-3.1.22
+procedures addressing remote access implementation and usage including restrictions,1,1,1,AC,AC.L2-3.1.12
+procedures addressing response to audit logging processing failures,1,1,1,AU,AU.L2-3.3.4
+procedures addressing security alerts advisories and directives,1,1,1,SI,SI.L2-3.14.3
+procedures addressing security assessment planning,1,1,1,CA,CA.L2-3.12.1
+procedures addressing security assessments,1,1,1,CA,CA.L2-3.12.1
+procedures addressing security engineering principles used in the specification design development implementation and modification of the system,1,1,1,SC,SC.L2-3.13.2
+procedures addressing security impact analysis for system changes,1,1,1,CM,CM.L2-3.4.4
+procedures addressing security training implementation,1,1,1,AT,AT.L2-3.2.2
+procedures addressing session authenticity,1,1,1,SC,SC.L2-3.13.15
+procedures addressing session lock,1,1,1,AC,AC.L2-3.1.10
+procedures addressing session termination,1,1,1,AC,AC.L2-3.1.11
+procedures addressing system backup,1,1,1,MP,MP.L2-3.8.9
+procedures addressing system configuration change control,1,1,1,CM,CM.L2-3.4.3
+procedures addressing system inventory,1,1,1,CM,CM.L2-3.4.1
+procedures addressing system maintenance tools,1,1,1,MA,MA.L2-3.7.4
+procedures addressing system maintenance tools and media,1,1,1,MA,MA.L2-3.7.2
+procedures addressing the baseline configuration of the system,1,1,1,CM,CM.L2-3.4.1
+procedures addressing time stamp generation,1,1,1,AU,AU.L2-3.3.7
+procedures addressing transmission confidentiality and integrity,1,1,1,SC,SC.L2-3.13.8
+procedures addressing unsuccessful logon attempts,1,1,1,AC,AC.L2-3.1.8
+procedures addressing user installed software,1,1,1,CM,CM.L2-3.4.9
+procedures addressing voip,1,1,1,SC,SC.L2-3.13.14
+procedures addressing wireless access implementation and usage including restrictions,1,1,1,AC,AC.L2-3.1.16
+procedures addressing wireless implementation and usage including restrictions,1,1,1,AC,AC.L2-3.1.17
+records of exit interviews,1,1,1,PS,PS.L2-3.9.2
+records of personnel transfer and termination actions,1,1,1,PS,PS.L2-3.9.2
+records of publicly accessible information reviews,1,1,1,AC,AC.L2-3.1.22
+records of response to nonpublic information on public websites,1,1,1,AC,AC.L2-3.1.22
+records of screened personnel,1,1,1,PS,PS.L2-3.9.1
+records of security alerts and advisories,1,1,1,SI,SI.L2-3.14.3
+records of terminated or revoked authenticators and credentials,1,1,1,PS,PS.L2-3.9.2
+relevant codes of federal regulations,1,1,1,AT,AT.L2-3.2.1
+remote access authorizations,1,1,1,AC,AC.L2-3.1.12
+reports of audit findings,1,1,1,AU,AU.L2-3.3.2
+review and update records associated with list of authorized or unauthorized software programs,1,1,1,CM,CM.L2-3.4.8
+reviewed and updated records of logged event types,1,1,1,AU,AU.L2-3.3.3
+risk assessment results,1,1,1,RA,RA.L2-3.11.1
+risk assessment reviews,1,1,1,RA,RA.L2-3.11.1
+risk assessment updates,1,1,1,RA,RA.L2-3.11.1
+security architecture documentation,1,1,1,SC,SC.L2-3.13.2
+security assessment evidence,1,1,1,CA,CA.L2-3.12.2
+security awareness training records,1,1,1,AC,AC.L2-3.1.22
+security impact analysis documentation,1,1,1,CM,CM.L2-3.4.4
+security plan,1,1,1,MP,MP.L2-3.8.9
+security planning policy and procedures,1,1,1,RA,RA.L2-3.11.1
+security requirements and specifications for the system,1,1,1,SC,SC.L2-3.13.2
+security training curriculum,1,1,1,AT,AT.L2-3.2.2
+security training materials,1,1,1,AT,AT.L2-3.2.2
+service level agreements,1,1,1,MA,MA.L2-3.7.6
+service provider contracts,1,1,1,MA,MA.L2-3.7.6
+specifications for preventing software program execution,1,1,1,CM,CM.L2-3.4.7
+system access authorizations,1,1,1,AC,AC.L2-3.1.4
+system architecture,1,1,1,SC,SC.L2-3.13.7
+system audit logs and records across different repositories,1,1,1,AU,AU.L2-3.3.5
+system auditable events,1,1,1,AU,AU.L2-3.3.1
+system backup logs or records,1,1,1,MP,MP.L2-3.8.9
+system baseline configuration,1,1,1,AC,AC.L2-3.1.3
+system component installation records,1,1,1,CM,CM.L2-3.4.1
+system component removal records,1,1,1,CM,CM.L2-3.4.1
+system configuration settings and associated documentation system audit logs and records,1,1,1,AU,AU.L2-3.3.8
+system events,1,1,1,AU,AU.L2-3.3.2
+system generated list of privileged users with access to management of audit logging functionality,1,1,1,AU,AU.L2-3.3.9
+system hardware and software,1,1,1,SC,SC.L2-3.13.7
+system inventory records,1,1,1,CM,CM.L2-3.4.1
+system media transport records,1,1,1,MP,MP.L2-3.8.6
+system monitoring audit records,1,1,1,AC,AC.L2-3.1.5
+system protocols,1,1,1,SI,SI.L2-3.14.6
+system security plan system design documentation,1,1,1,IA,IA.L2-3.5.1
+terms and conditions for external systems,1,1,1,AC,AC.L2-3.1.20
+test results from the installation of software and firmware updates to correct system flaws,1,1,1,SI,SI.L2-3.14.1
+training materials and or records,1,1,1,AC,AC.L2-3.1.22
+voip implementation guidance,1,1,1,SC,SC.L2-3.13.14
+voip usage restrictions,1,1,1,SC,SC.L2-3.13.14
+wireless access authorizations,1,1,1,AC,AC.L2-3.1.16
