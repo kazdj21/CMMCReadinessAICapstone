@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import unittest
 
+from core.fixtures import load_fixture
 from debugger.trace_runner import run_trace
 from debugger.viewer import render_viewer
 
@@ -18,9 +19,10 @@ class VisualDebuggerTests(unittest.TestCase):
         self.assertEqual("pending", mapping["outputs"]["review_status"])
         snapshot = next(event["outputs"] for event in trace["events"]
                         if event["title"] == "Reload persisted workspace")
-        # The Pacific Shield fixture starts with one record; the trace adds another.
-        self.assertEqual(2, len(snapshot["evidence"]))
-        self.assertEqual(1, len(snapshot["mappings"]))
+        fixture = load_fixture("organization_a")
+        # The trace adds one evidence record and one mapping to the seeded fixture.
+        self.assertEqual(len(fixture["evidence"]) + 1, len(snapshot["evidence"]))
+        self.assertEqual(len(fixture["mappings"]) + 1, len(snapshot["mappings"]))
         self.assertTrue(any(event["title"] == "Calculate deterministic metrics" for event in trace["events"]))
         self.assertTrue(any(event["title"] == "Generate draft readiness PDF" for event in trace["events"]))
 

@@ -56,7 +56,16 @@ def main() -> None:
             continue
         with tempfile.TemporaryDirectory(prefix="crai-live-eval-") as temp:
             workspace = WorkspaceService(WorkspaceStore(Path(temp) / "workspace.json"), corpus)
-            workspace.reset(load_fixture(fixture_name))
+            fixture = load_fixture(fixture_name)
+            # Keep this evaluation independent of the demo mappings that now
+            # populate the dashboard fixtures. L05 remains an empty-evidence case.
+            fixture["mappings"] = []
+            fixture["review_history"] = []
+            fixture["recommendations"] = []
+            if case_id == "L05":
+                fixture["assets"] = []
+                fixture["evidence"] = []
+            workspace.reset(fixture)
             if case_id == "L04":
                 evidence = workspace.snapshot()["evidence"][0]
                 workspace.edit_evidence(evidence["evidence_id"], {"description": evidence["description"] +

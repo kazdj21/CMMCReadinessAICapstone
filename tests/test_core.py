@@ -44,7 +44,7 @@ class CoreServiceTests(unittest.TestCase):
         self.service.reset(fixture)
         reloaded = WorkspaceService(WorkspaceStore(self.store.path), CORPUS).snapshot()
         self.assertEqual(fixture["organization"]["name"], reloaded["organization"]["name"])
-        self.assertEqual(1, len(reloaded["evidence"]))
+        self.assertEqual(len(fixture["evidence"]), len(reloaded["evidence"]))
 
     def test_validation_duplicate_and_linked_asset_protection(self):
         self.service.reset(load_fixture("organization_a"))
@@ -56,7 +56,8 @@ class CoreServiceTests(unittest.TestCase):
             self.service.add_evidence({**evidence, "created_at": None})
 
     def test_asset_edit_and_evidence_delete_preserve_history(self):
-        self.service.reset(load_fixture("organization_a"))
+        fixture = load_fixture("organization_a")
+        self.service.reset(fixture)
         data = self.service.snapshot()
         asset_id = data["assets"][0]["asset_id"]
         evidence_id = data["evidence"][0]["evidence_id"]
@@ -66,9 +67,10 @@ class CoreServiceTests(unittest.TestCase):
         self.service.review_mapping(mapping["mapping_id"], "rejected", "Not relevant in this scenario")
         self.service.delete_evidence(evidence_id)
         after = self.service.snapshot()
-        self.assertEqual([], after["evidence"])
-        self.assertEqual([], after["mappings"])
-        self.assertIn("evidence_deleted", [h.get("reason") for h in after["review_history"]])
+        self.assertEqual(len(fixture["evidence"]) - 1, len(after["evidence"]))
+        self.assertFalse(any(m["evidence_id"] == evidence_id for m in after["mappings"]))
+        self.assertTrue(any(h.get("evidence_id") == evidence_id and h.get("reason") == "evidence_deleted"
+                            for h in after["review_history"]))
 
     def test_invalid_mapping_and_duplicate_pair(self):
         self.service.reset(load_fixture("organization_a"))

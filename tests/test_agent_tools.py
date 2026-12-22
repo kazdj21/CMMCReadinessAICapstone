@@ -66,13 +66,14 @@ class AgentToolTests(unittest.TestCase):
 
     def test_proposal_is_pending_and_updates_deterministic_metrics(self):
         evidence_id = self.workspace.snapshot()["evidence"][0]["evidence_id"]
+        before = self.tools.get_readiness_metrics()
         result = self.tools.propose_mapping(evidence_id, "AC.L2-3.1.1",
                                             "AC.L2-3.1.1[a]", "Account review relevance requires human check.")
         self.assertEqual("pending", result["mapping"]["review_status"])
         self.assertEqual("agent", result["mapping"]["proposed_by"])
         metrics = self.tools.get_readiness_metrics()
-        self.assertEqual(1, metrics["pending_mapping_count"])
-        self.assertEqual(0, metrics["accepted_objective_count"])
+        self.assertEqual(before["pending_mapping_count"] + 1, metrics["pending_mapping_count"])
+        self.assertEqual(before["accepted_objective_count"], metrics["accepted_objective_count"])
         self.assertEqual(320, metrics["reference_objective_count"])
 
     def test_invalid_identifiers_duplicate_and_bad_limits_are_rejected_without_mutation(self):

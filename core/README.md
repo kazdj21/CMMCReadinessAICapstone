@@ -43,7 +43,7 @@ Provides Streamlit-cached factories for the shared `RegulatoryCorpus` and `Works
 
 ### `fixtures.py`
 
-Contains stable-ID, wholly fictional demonstration workspaces. `load_fixture()` returns a deep copy so a caller cannot mutate the fixture template; `write_fixtures()` can create readable JSON snapshots for reproducible demos or tests. Fixture content is illustrative and is not evidence of real implementation, maturity, or compliance.
+Contains three stable-ID, wholly fictional demonstration workspaces with asset inventories, evidence records, and varied seeded mapping-review states. The states are marked as illustrative demo reviews so they can populate the dashboard without implying real assessment work. `load_fixture()` returns a deep copy so a caller cannot mutate the fixture template; `write_fixtures()` can create readable JSON snapshots for reproducible demos or tests. Fixture content is not evidence of real implementation, maturity, or compliance.
 
 ## Data flow
 
